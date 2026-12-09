@@ -1,0 +1,617 @@
+{
+ "data": {
+  "source": "Yahoo Finance ZB=F, 60m bars",
+  "first_bar_utc": "2024-12-11 21:00:00+00:00",
+  "last_bar_utc": "2026-12-08 20:00:00+00:00",
+  "raw_rows": 11309,
+  "duplicate_timestamps": 0,
+  "off_grid_rows_snapped": 22,
+  "max_snap_distance_ticks": 0.01611328125,
+  "invalid_ohlc_rows_dropped": 0,
+  "clean_rows": 11309,
+  "sessions": 491,
+  "first_session": "2024-12-12",
+  "last_session": "2026-12-08",
+  "span_years": 1.9876796714579055,
+  "excluded_sessions": {
+   "fewer than min_bars": 36,
+   "contract splice": 17
+  },
+  "bars_per_session": {
+   "5": 1,
+   "6": 8,
+   "7": 3,
+   "8": 8,
+   "9": 18,
+   "14": 30,
+   "15": 421,
+   "16": 2
+  }
+ },
+ "config": {
+  "symbol": "ZB=F",
+  "snapshot": "data/raw/zb_hourly_yahoo_2024-12-11_2026-12-08.csv",
+  "session_timezone": "Asia/Dubai",
+  "session_start_hour": 1,
+  "session_end_hour": 16,
+  "min_bars": 2,
+  "tick_size": 0.03125,
+  "dollars_per_tick": 31.25,
+  "ticks_to_close_threshold": 4,
+  "commission_round_trip": 5.0,
+  "stop_slippage_ticks": 0.0,
+  "limit_through_ticks": 1,
+  "splice_gap_ticks": 3,
+  "starting_balance": 100000.0,
+  "train_days": 365,
+  "null_sims": 1000,
+  "seed": 20261208
+ },
+ "session_metrics": {
+  "sessions": 491,
+  "mean_max_deviation_pct": 0.4724302358580184,
+  "median_max_deviation_pct": 0.4142502071251036,
+  "std_max_deviation_pct": 0.2644966451627899,
+  "mean_regression_pct": 0.27224514364254293,
+  "median_regression_pct": 0.2183406113537118,
+  "std_regression_pct": 0.25472312811899633,
+  "median_regression_ratio": 0.5416666666666666,
+  "regression_to_close_frequency": 0.42769857433808556,
+  "upward_sessions": 254,
+  "downward_sessions": 237
+ },
+ "null_structure": {
+  "median_regression_ratio": {
+   "observed": 0.5416666666666666,
+   "null_mean": 0.5953187158812241,
+   "null_p05": 0.5333333333333333,
+   "null_p95": 0.6666666666666666,
+   "p_value": 0.9250749250749251
+  },
+  "regression_to_close_frequency": {
+   "observed": 0.42769857433808556,
+   "null_mean": 0.4493951120162933,
+   "null_p05": 0.41140529531568226,
+   "null_p95": 0.4847250509164969,
+   "p_value": 0.8481518481518482
+  }
+ },
+ "null_structure_naive_definition": {
+  "median_regression_ratio": {
+   "observed": 0.8214285714285714,
+   "null_mean": 0.8489253649251894,
+   "null_p05": 0.8,
+   "null_p95": 0.9,
+   "p_value": 0.8261738261738262
+  },
+  "regression_to_close_frequency": {
+   "observed": 0.6008146639511202,
+   "null_mean": 0.6091853360488799,
+   "null_p05": 0.5742362525458249,
+   "null_p95": 0.6415478615071283,
+   "p_value": 0.6793206793206793
+  }
+ },
+ "distributions": {
+  "deviation": {
+   "chosen": "lognorm",
+   "params": [
+    0.48330918166574327,
+    0.0,
+    0.41901419201611817
+   ],
+   "selection_rule": "lowest BIC among maximum-likelihood fits",
+   "validation": {
+    "fitted_mean": 0.47092491870970205,
+    "observed_mean": 0.4724302358580184,
+    "fitted_median": 0.41901419201611817,
+    "observed_median": 0.4142502071251036,
+    "fitted_std": 0.2415636814653753,
+    "observed_std": 0.2644966451627899,
+    "mean_defined": true,
+    "variance_defined": true
+   },
+   "candidates": [
+    {
+     "distribution": "lognorm",
+     "k": 2,
+     "loglik": 87.40323294066722,
+     "aic": -170.80646588133445,
+     "bic": -162.4135776257454,
+     "ks_stat": 0.035120236006642574,
+     "ks_p": 0.5677378262491152,
+     "hist_sse": 0.0734007276012777
+    },
+    {
+     "distribution": "burr",
+     "k": 3,
+     "loglik": 89.81669510722912,
+     "aic": -173.63339021445825,
+     "bic": -161.0440578310747,
+     "ks_stat": 0.02263713376323695,
+     "ks_p": 0.9579895824982179,
+     "hist_sse": 0.054100365207363436
+    },
+    {
+     "distribution": "burr12",
+     "k": 3,
+     "loglik": 89.6150253636174,
+     "aic": -173.2300507272348,
+     "bic": -160.64071834385126,
+     "ks_stat": 0.024635700843115726,
+     "ks_p": 0.9195920074331767,
+     "hist_sse": 0.058945614053779904
+    },
+    {
+     "distribution": "gumbel_r",
+     "k": 2,
+     "loglik": 78.95915899347486,
+     "aic": -153.91831798694972,
+     "bic": -145.52542973136067,
+     "ks_stat": 0.043182980429697815,
+     "ks_p": 0.3102009111444982,
+     "hist_sse": 0.14763897527804906
+    },
+    {
+     "distribution": "weibull_max",
+     "k": 3,
+     "loglik": 78.95481362488269,
+     "aic": -151.90962724976538,
+     "bic": -139.32029486638183,
+     "ks_stat": 0.042047075102014664,
+     "ks_p": 0.34098089550373323,
+     "hist_sse": 0.1446254486905049
+    },
+    {
+     "distribution": "gamma",
+     "k": 2,
+     "loglik": 71.16930844411011,
+     "aic": -138.33861688822023,
+     "bic": -129.9457286326312,
+     "ks_stat": 0.06428779058396972,
+     "ks_p": 0.033035184867329925,
+     "hist_sse": 0.2856776420068682
+    },
+    {
+     "distribution": "invweibull",
+     "k": 2,
+     "loglik": 43.48836788894125,
+     "aic": -82.9767357778825,
+     "bic": -74.58384752229345,
+     "ks_stat": 0.07997100439494753,
+     "ks_p": 0.0035294589525718873,
+     "hist_sse": 0.8562261355554494
+    },
+    {
+     "distribution": "weibull_min",
+     "k": 2,
+     "loglik": 26.22376682506368,
+     "aic": -48.44753365012736,
+     "bic": -40.05464539453832,
+     "ks_stat": 0.10336293909278636,
+     "ks_p": 5.07885042135672e-05,
+     "hist_sse": 1.0966142031164923
+    }
+   ]
+  },
+  "regression": {
+   "chosen": "gamma",
+   "params": [
+    1.4646823037848131,
+    0.0,
+    0.19417814199267538
+   ],
+   "selection_rule": "lowest BIC among maximum-likelihood fits",
+   "validation": {
+    "fitted_mean": 0.28440928835848633,
+    "observed_mean": 0.28440928835848633,
+    "fitted_median": 0.2229425032395774,
+    "observed_median": 0.23929832970486964,
+    "fitted_std": 0.23500227058245612,
+    "observed_std": 0.2536181139425077,
+    "mean_defined": true,
+    "variance_defined": true
+   },
+   "candidates": [
+    {
+     "distribution": "gamma",
+     "k": 2,
+     "loglik": 139.6597467491581,
+     "aic": -275.3194934983162,
+     "bic": -267.014028108908,
+     "ks_stat": 0.050390607732111625,
+     "ks_p": 0.17759743577171583,
+     "hist_sse": 0.2974828127397302
+    },
+    {
+     "distribution": "burr12",
+     "k": 3,
+     "loglik": 140.8973329172847,
+     "aic": -275.7946658345694,
+     "bic": -263.3364677504571,
+     "ks_stat": 0.05370789088947933,
+     "ks_p": 0.1281105482899143,
+     "hist_sse": 0.3456403197218037
+    },
+    {
+     "distribution": "weibull_min",
+     "k": 2,
+     "loglik": 135.8801155798765,
+     "aic": -267.760231159753,
+     "bic": -259.4547657703448,
+     "ks_stat": 0.04935722112505073,
+     "ks_p": 0.19576753274075398,
+     "hist_sse": 0.32244573971655843
+    },
+    {
+     "distribution": "burr",
+     "k": 3,
+     "loglik": 137.51839528865648,
+     "aic": -269.03679057731296,
+     "bic": -256.57859249320063,
+     "ks_stat": 0.059733958394056236,
+     "ks_p": 0.06707934789579029,
+     "hist_sse": 0.6007260291995365
+    },
+    {
+     "distribution": "lognorm",
+     "k": 2,
+     "loglik": 129.88565803688914,
+     "aic": -255.77131607377828,
+     "bic": -247.46585068437008,
+     "ks_stat": 0.09167986876505846,
+     "ks_p": 0.0006891321293679336,
+     "hist_sse": 0.8456423714821003
+    },
+    {
+     "distribution": "gumbel_r",
+     "k": 2,
+     "loglik": 97.10766488980096,
+     "aic": -190.21532977960192,
+     "bic": -181.90986439019372,
+     "ks_stat": 0.08062828584795603,
+     "ks_p": 0.004179654825762163,
+     "hist_sse": 1.469380127926804
+    },
+    {
+     "distribution": "weibull_max",
+     "k": 3,
+     "loglik": 97.10754457532542,
+     "aic": -188.21508915065084,
+     "bic": -175.75689106653851,
+     "ks_stat": 0.08064156707897663,
+     "ks_p": 0.004171190633373308,
+     "hist_sse": 1.4690015440684767
+    },
+    {
+     "distribution": "invweibull",
+     "k": 2,
+     "loglik": 72.69483838593095,
+     "aic": -141.3896767718619,
+     "bic": -133.0842113824537,
+     "ks_stat": 0.12704325819367662,
+     "ks_p": 4.51270047630174e-07,
+     "hist_sse": 3.1186680303307805
+    }
+   ]
+  }
+ },
+ "ev_model": {
+  "ev_optimal_params": {
+   "entry_pct": 0.45170442149358236,
+   "stop_pct": 4.999991127997923,
+   "take_profit_pct": 2.392415752323873e-09
+  },
+  "p_stop": 1.4501363459494178e-07,
+  "p_entry": 0.4382389880874621,
+  "p_tp": 0.19096107254549438,
+  "ev_per_side_pct": 0.017911822529616053,
+  "predicted_gross_pnl_usd": 20068.417157070908
+ },
+ "backtest": {
+  "trade_through": {
+   "full_sample": {
+    "params": {
+     "entry_pct": 0.6896635916849618,
+     "stop_pct": 1.2513578363203206,
+     "take_profit_pct": 0.17247700105124236
+    },
+    "total_pnl": 4875.0,
+    "return_pct": 4.875,
+    "annualized_return_pct": 2.45260847107438,
+    "max_drawdown": 1130.0,
+    "num_trades": 75,
+    "win_rate": 0.5333333333333333,
+    "avg_pnl_per_trade": 65.0,
+    "avg_win": 309.0625,
+    "avg_loss": -213.92857142857142,
+    "profit_factor": 1.651085141903172,
+    "exits": {
+     "session_close": 60,
+     "take_profit": 11,
+     "stop": 4
+    },
+    "model_ev_at_params_pct": 0.007106679792848267
+   },
+   "at_ev_optimal_params": {
+    "total_pnl": 370.0,
+    "return_pct": 0.37,
+    "annualized_return_pct": 0.18614669421487604,
+    "max_drawdown": 5585.0,
+    "num_trades": 201,
+    "win_rate": 0.4925373134328358,
+    "avg_pnl_per_trade": 1.8407960199004976,
+    "avg_win": 267.0959595959596,
+    "avg_loss": -255.61274509803923,
+    "profit_factor": 1.0141911976220155,
+    "exits": {
+     "session_close": 178,
+     "take_profit": 23
+    }
+   },
+   "oos": {
+    "split_date": "2025-12-12",
+    "train_sessions": 244,
+    "test_sessions": 247,
+    "train_params": {
+     "entry_pct": 0.5402777589429142,
+     "stop_pct": 1.2304702356093364,
+     "take_profit_pct": 0.1359525371499259
+    },
+    "train_ev_seed": {
+     "entry_pct": 0.48131442755616216,
+     "stop_pct": 4.999974287017313,
+     "take_profit_pct": 5.554636949965686e-06
+    },
+    "train": {
+     "total_pnl": 6006.25,
+     "return_pct": 6.00625,
+     "annualized_return_pct": 6.026875858516483,
+     "max_drawdown": 1535.0,
+     "num_trades": 80,
+     "win_rate": 0.575,
+     "avg_pnl_per_trade": 75.078125,
+     "avg_win": 300.0271739130435,
+     "avg_loss": -229.26470588235293,
+     "profit_factor": 1.7705259781911482,
+     "exits": {
+      "session_close": 63,
+      "take_profit": 15,
+      "stop": 2
+     }
+    },
+    "test": {
+     "total_pnl": -1383.75,
+     "return_pct": -1.38375,
+     "annualized_return_pct": -1.4000406855955678,
+     "max_drawdown": 3408.75,
+     "num_trades": 58,
+     "win_rate": 0.46551724137931033,
+     "avg_pnl_per_trade": -23.857758620689655,
+     "avg_win": 223.00925925925927,
+     "avg_loss": -238.8709677419355,
+     "profit_factor": 0.8131330182309251,
+     "exits": {
+      "session_close": 47,
+      "take_profit": 9,
+      "stop": 2
+     }
+    }
+   },
+   "null_optimized_full_sample": {
+    "observed": 4875.0,
+    "null_mean": 4928.48375,
+    "null_median": 4334.375,
+    "null_p95": 9994.5,
+    "p_value": 0.4075924075924076
+   },
+   "null_oos_test_frozen_params": {
+    "observed": -1383.75,
+    "null_mean": -1636.23125,
+    "null_median": -1576.25,
+    "null_p95": 2261.3749999999964,
+    "p_value": 0.4725274725274725
+   },
+   "null_full_sample_params_no_search_adjustment": {
+    "observed": 4875.0,
+    "null_mean": -1913.01625,
+    "null_median": -1890.625,
+    "null_p95": 2710.3124999999973,
+    "p_value": 0.01098901098901099
+   }
+  },
+  "touch": {
+   "full_sample": {
+    "params": {
+     "entry_pct": 0.31413714560990547,
+     "stop_pct": 1.5610310209847134,
+     "take_profit_pct": 0.09652486089676302
+    },
+    "total_pnl": 22247.5,
+    "return_pct": 22.2475,
+    "annualized_return_pct": 11.192698863636364,
+    "max_drawdown": 3106.25,
+    "num_trades": 413,
+    "win_rate": 0.639225181598063,
+    "avg_pnl_per_trade": 53.8680387409201,
+    "avg_win": 217.30113636363637,
+    "avg_loss": -235.70469798657717,
+    "profit_factor": 1.6334709567198178,
+    "exits": {
+     "session_close": 222,
+     "take_profit": 188,
+     "stop": 3
+    },
+    "model_ev_at_params_pct": -0.010925302214703354
+   },
+   "at_ev_optimal_params": {
+    "total_pnl": 9458.75,
+    "return_pct": 9.45875,
+    "annualized_return_pct": 4.75868930785124,
+    "max_drawdown": 2663.75,
+    "num_trades": 227,
+    "win_rate": 0.5594713656387665,
+    "avg_pnl_per_trade": 41.668502202643175,
+    "avg_win": 263.45472440944883,
+    "avg_loss": -240.0,
+    "profit_factor": 1.3941145833333333,
+    "exits": {
+     "session_close": 195,
+     "take_profit": 32
+    }
+   },
+   "oos": {
+    "split_date": "2025-12-12",
+    "train_sessions": 244,
+    "test_sessions": 247,
+    "train_params": {
+     "entry_pct": 0.3168065696307153,
+     "stop_pct": 1.4978058808432169,
+     "take_profit_pct": 0.09598748385074524
+    },
+    "train_ev_seed": {
+     "entry_pct": 0.48131442755616216,
+     "stop_pct": 4.999974287017313,
+     "take_profit_pct": 5.554636949965686e-06
+    },
+    "train": {
+     "total_pnl": 11096.25,
+     "return_pct": 11.09625,
+     "annualized_return_pct": 11.134355254120878,
+     "max_drawdown": 2950.0,
+     "num_trades": 212,
+     "win_rate": 0.6320754716981132,
+     "avg_pnl_per_trade": 52.340801886792455,
+     "avg_win": 222.1455223880597,
+     "avg_loss": -239.375,
+     "profit_factor": 1.5942960433822053,
+     "exits": {
+      "session_close": 113,
+      "take_profit": 97,
+      "stop": 2
+     }
+    },
+    "test": {
+     "total_pnl": 11128.75,
+     "return_pct": 11.12875,
+     "annualized_return_pct": 11.259767139889197,
+     "max_drawdown": 2941.25,
+     "num_trades": 193,
+     "win_rate": 0.6269430051813472,
+     "avg_pnl_per_trade": 57.6619170984456,
+     "avg_win": 223.30578512396696,
+     "avg_loss": -220.71180555555554,
+     "profit_factor": 1.7003067725949814,
+     "exits": {
+      "session_close": 111,
+      "take_profit": 81,
+      "stop": 1
+     }
+    }
+   },
+   "null_optimized_full_sample": {
+    "observed": 22247.5,
+    "null_mean": 17313.9325,
+    "null_median": 17058.75,
+    "null_p95": 26102.937499999996,
+    "p_value": 0.15384615384615385
+   },
+   "null_oos_test_frozen_params": {
+    "observed": 11128.75,
+    "null_mean": 2798.02,
+    "null_median": 2703.75,
+    "null_p95": 8970.9375,
+    "p_value": 0.014985014985014986
+   },
+   "null_full_sample_params_no_search_adjustment": {
+    "observed": 22247.5,
+    "null_mean": 6945.86,
+    "null_median": 6851.25,
+    "null_p95": 16335.1875,
+    "p_value": 0.004995004995004995
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "baseline (trade-through fills)",
+   "sessions": 491,
+   "full_pnl": 4875.0,
+   "full_trades": 75,
+   "full_max_drawdown": 1130.0,
+   "oos_train_pnl": 6006.25,
+   "oos_test_pnl": -1383.75,
+   "oos_test_trades": 58
+  },
+  {
+   "variant": "fill on touch",
+   "sessions": 491,
+   "full_pnl": 22247.5,
+   "full_trades": 413,
+   "full_max_drawdown": 3106.25,
+   "oos_train_pnl": 11096.25,
+   "oos_test_pnl": 11128.75,
+   "oos_test_trades": 193
+  },
+  {
+   "variant": "no splice filter",
+   "sessions": 508,
+   "full_pnl": 6918.75,
+   "full_trades": 385,
+   "full_max_drawdown": 3335.0,
+   "oos_train_pnl": 8088.75,
+   "oos_test_pnl": -1711.25,
+   "oos_test_trades": 86
+  },
+  {
+   "variant": "complete sessions only (>= 14 bars)",
+   "sessions": 453,
+   "full_pnl": 6346.25,
+   "full_trades": 387,
+   "full_max_drawdown": 3746.25,
+   "oos_train_pnl": 6583.75,
+   "oos_test_pnl": -2003.75,
+   "oos_test_trades": 57
+  },
+  {
+   "variant": "US Eastern session, 16:00 to 07:00",
+   "sessions": 481,
+   "full_pnl": 5725.0,
+   "full_trades": 55,
+   "full_max_drawdown": 811.25,
+   "oos_train_pnl": 4851.25,
+   "oos_test_pnl": 522.5,
+   "oos_test_trades": 33
+  },
+  {
+   "variant": "no commission",
+   "sessions": 491,
+   "full_pnl": 6562.5,
+   "full_trades": 401,
+   "full_max_drawdown": 3656.25,
+   "oos_train_pnl": 6375.0,
+   "oos_test_pnl": -1093.75,
+   "oos_test_trades": 58
+  },
+  {
+   "variant": "commission $10 round trip",
+   "sessions": 491,
+   "full_pnl": 3656.25,
+   "full_trades": 75,
+   "full_max_drawdown": 1416.25,
+   "oos_train_pnl": 5606.25,
+   "oos_test_pnl": -1673.75,
+   "oos_test_trades": 58
+  },
+  {
+   "variant": "one tick slippage on stops",
+   "sessions": 491,
+   "full_pnl": 4125.0,
+   "full_trades": 75,
+   "full_max_drawdown": 1311.25,
+   "oos_train_pnl": 5943.75,
+   "oos_test_pnl": -1446.25,
+   "oos_test_trades": 58
+  }
+ ]
+}
